@@ -48,7 +48,7 @@ repos:
   # and impostor commits. Set GH_TOKEN to enable the audits that need the API;
   # without it only the offline subset runs.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 06a39750ec31860bb44f2acf67182c40016cd1e7 # frozen: v1.32.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8 # frozen: v1.33.1
     hooks:
       - id: zizmor
 
@@ -60,7 +60,7 @@ repos:
     hooks:
       - id: jactionlint
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: df5a947a3af0dba56640e644c6b9316184749168 # frozen: v0.3.4
+    rev: 539ea2e1c5a0eb8adeb5fe0b1e2eb66fa5827042 # frozen: v0.3.5
     hooks:
       - id: rumdl
         args: [--fix]
