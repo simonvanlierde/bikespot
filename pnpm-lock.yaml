@@ -185,8 +185,8 @@ importers:
         specifier: ^2.11.4
         version: 2.11.4(preact@11.2.0)
       lucide-preact:
-        specifier: 1.73.0
-        version: 1.73.0(preact@11.2.0)
+        specifier: 1.84.0
+        version: 1.84.0(preact@11.2.0)
       preact:
         specifier: ^11.2.0
         version: 11.2.0
@@ -2877,8 +2877,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-preact@1.73.0:
-    resolution: {integrity: sha512-YGfqwdb6t7aNz2L6ZMJ5djCfd+go4q7omAt5GgaH/SkA0MaT5+p5ynjVj15Brz2NA/XCHSRKsL++mXZdVn73Mg==}
+  lucide-preact@1.84.0:
+    resolution: {integrity: sha512-+MYfYl59msUb4apJPz1BtA2/Rw3muTL2j8fOPBPmY2xuySIacIDDnCQFA3QvSg71ZItqQPgtSWieRXRLdhm6QA==}
     peerDependencies:
       preact: ^10.27.2 || ^11.0.0-0
 
@@ -6029,7 +6029,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-preact@1.73.0(preact@11.2.0):
+  lucide-preact@1.84.0(preact@11.2.0):
     dependencies:
       preact: 11.2.0
 
