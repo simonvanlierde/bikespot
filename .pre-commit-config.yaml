@@ -23,7 +23,7 @@ repos:
 
   # Tolerates JSONC configs (tsconfig, VS Code settings).
   - repo: https://github.com/simonvanlierde/jsonvet
-    rev: 5a7903a825c1f525a792a72a6ce92fe7f507df94 # frozen: v4.0.0
+    rev: bcbb9c3eb6199f81d430fbf5643a6b774103e631 # frozen: v4.1.1
     hooks:
       - id: jsonvet
 
@@ -40,7 +40,7 @@ repos:
 
   # gitleaks' successor from the same authors. gitleaks takes security fixes only.
   - repo: https://github.com/betterleaks/betterleaks
-    rev: 39d5bdcf34db54e944facac5cf6e8b03db5e2b99 # frozen: v1.10.1
+    rev: bc75d2b1c15aa90276023ec7fd4c61ef5853af76 # frozen: v2.0.3
     hooks:
       - id: betterleaks
 
@@ -56,11 +56,11 @@ repos:
   # and shellcheck over every `run:` when shellcheck is on PATH. jactionlint is a
   # maintained fork of actionlint that adds release, cache and concurrency checks.
   - repo: https://github.com/jdx/jactionlint
-    rev: 1342457921f4894b882889c5beaa42ff39d417e4 # frozen: v2.7.0
+    rev: e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5 # frozen: v3.1.0
     hooks:
       - id: jactionlint
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: bbae6c7d03f733058116f922c835a7fd500ce30a # frozen: v0.3.10
+    rev: 1f6f8de598174a974d62541e46694dfa52d6b563 # frozen: v0.4.3
     hooks:
       - id: rumdl
         args: [--fix]
